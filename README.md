@@ -1,7 +1,7 @@
-<h1 align="center"> 📄 RAG </h1>
+<h1 align="center"> 📄 RAG Techniques </h1>
 <p align="center">
 
-<img width="800" height="400" alt="8AE94339-2C08-4041-A43B-B1B1755B1D18" src="https://github.com/user-attachments/assets/a1f485e2-e8b0-4758-994f-3fa4459812f6" />
+<img width="1000" height="500" alt="a693ad62-5dcb-4d46-98ef-78cc5d9db0d0" src="https://github.com/user-attachments/assets/a451bbd4-0f5a-4a30-9d8a-569e7c2f9e2d" />
 </p>
 
 ## 💻 Linguagem usada no projeto
@@ -10,7 +10,6 @@
 ---
 
 ## 📌 Sobre
-
 Este projeto foi desenvolvido como parte das atividades do curso **Alura – LangChain: Técnicas Avançadas de RAG**.
 
 O objetivo do projeto foi aprofundar o entendimento sobre arquiteturas de **Retrieval-Augmented Generation (RAG)**, explorando técnicas capazes de melhorar a recuperação de informações e a qualidade das respostas geradas por modelos de linguagem.
@@ -50,10 +49,9 @@ Durante o desenvolvimento deste projeto, foram aplicados conceitos importantes r
 ---
 
 ## 🔄 Fluxo do sistema
-
-```text
-PDFs → Chunking → Embeddings → Milvus → Retrieval → LLM → Resposta Gerada
-```
+<p align="center">
+<img width="800" height="400" alt="8AE94339-2C08-4041-A43B-B1B1755B1D18" src="https://github.com/user-attachments/assets/a1f485e2-e8b0-4758-994f-3fa4459812f6" />
+</p>
 
 ---
 
